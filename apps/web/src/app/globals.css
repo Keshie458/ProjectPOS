@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --lime: #BEFF0A;
+  --lime-light: #d4ff5c;
+  --lime-dark: #a0dd00;
+  --navy: #0F1B2D;
+  --navy-light: #1a2d47;
+  --navy-lighter: #253a54;
+}
+
+body {
+  background-color: #f5f5f5;
+  color: #171717;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 9999px;
+}
+
+/* Hide number input spinners */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Print styles */
+@media print {
+  @page {
+    size: 80mm auto;
+    margin: 0mm;
+  }
+
+  body {
+    background: white;
+    margin: 0;
+  }
+}
